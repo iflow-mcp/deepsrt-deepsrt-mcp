@@ -1,6 +1,6 @@
 {
   "name": "@iflow-mcp/deepsrt-deepsrt-mcp",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "description": "DeepSRT MCP Server - YouTube video summarization and transcript extraction",
   "type": "module",
   "bin": {

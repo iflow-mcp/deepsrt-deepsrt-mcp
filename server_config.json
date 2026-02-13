@@ -1,0 +1,1 @@
+{"serverConfig": "{\"mcpServers\":{\"deepsrt-mcp\":{\"command\":\"npx\",\"args\":[\"-y\",\"@iflow-mcp/deepsrt-deepsrt-mcp\"],\"values\":{}}}}"}
